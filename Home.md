@@ -1,1 +1,18 @@
-Welcome to the Home wiki!
+SmarterApp Online Test Delivery System
+
+SmarterApp_logo.png
+
+Welcome to the SmarterApp Source Home Page. SmarterApp is a community of organizations devoted to collaboration on an open software suite for the support of educational assessment. The project is used by but is not exclusive to the Smarter Balanced Assessment Consortium.
+
+All available repositories can be seen here.
+
+A General Discussion Forum is also available for questions.
+
+Developer Resources
+
+* SmarterApp Announcements and Releases (2016)
+* SmarterApp Announcements and Releases (2014)
+* SmarterApp Announcements and Releases (2015)
+* Developer Quickstart Guide
+* SmarterApp Online Test Delivery System
+* Installation / upgrade instructions for Maven in STS
