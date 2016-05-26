@@ -1,5 +1,3 @@
-### SmarterApp Announcements and Releases (2016)
-
 #### Releases
 
 #### 2016-May-25: R02.00.03
