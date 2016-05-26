@@ -91,6 +91,7 @@ The following are the features implemented and bugs fixed since the last release
 
 #### 2016-Feb-16 (SPECIAL RELEASE): R01.00.74
 `R01.00.74-20160216` - In this release, unused test cases were removed from [SharedMultijar](https://github.com/SmarterApp/SharedMultijar). Additionally, this release contains TDS performance improvements with changes to the following components:
+
 1. [TDSDLL](https://github.com/SmarterApp/TDSDLL): One update was made to StudentDLL.java for a slow query when there is a large number of existing test results.This is the query that can be skipped if there is a single form.
 2. TDS ([Student](https://github.com/SmarterApp/Student)): The changes in student are primarily in a new package: tds.student.performance. Changes focus on reducing the number of calls from the application server to the database. Accomplished by replacing temporary tables with data structures, combining queries and caching.
 3. TDS ([Proctor](https://github.com/SmarterApp/Proctor)): Switched the database pool from c3p0 to HikariCP, a high performance pool.
