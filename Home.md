@@ -11,7 +11,7 @@ A [General Discussion Forum](http://forum.opentestsystem.org/viewforum.php?f=19)
 ### Developer Resources
 
 * [SmarterApp Announcements and Releases (2016)](Announcements-and-Releases-2016)
-* [SmarterApp Announcements and Releases (2014)]()
-* [SmarterApp Announcements and Releases (2015)]()
-* [Developer Quickstart Guide]()
+* [SmarterApp Announcements and Releases (2015)](Announcements-and-Releases-2015)
+* [SmarterApp Announcements and Releases (2014)](Announcements-and-Releases-2014)
+* [Developer Quickstart Guide](Developer-Quickstart-Guide)
 * [Installation / upgrade instructions for Maven in STS]()
