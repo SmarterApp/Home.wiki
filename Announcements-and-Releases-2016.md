@@ -23,7 +23,6 @@ The following are the enhancements implemented since the last release:
 |SB-1497|Add support for new, IAT-formatted Administrative Packages for TDS and TIS|TDS DLL, Test Integration|
 
 #### 2016-Apr-07: R02.00.02
-
 `R02.00.02-20160407` - This release contains multiple bug fixes and enhancements.
 
 1. [TDSDLL](https://github.com/SmarterApp/TDSDLL): Practice test is shown as completed immediately after you open the test.
@@ -78,26 +77,34 @@ The following are the features implemented and bugs fixed since the last release
 |SB-1426|ART: Improve Security and Usability [Task Order 15]|Admin and Reg Tools (ART), OpenDJ|
 |SB-1479|CoreStandards:mysql Datasource is not configured to support idle connections check|CoreStandards|
 
-2016-Feb-29: R02.00.00
-R02.00.00-20160229 - This release features a major upgrade of Test Authoring and its components, as part of Smarter Balanced Task Orders 2 and 3: 1) Test Authoring, 2) TSB, 3) TIB, 4) TDSDLL, 5) Itemselection, 6) Core Standards, 7) ART version updates, and 8) Administrative script updates. This additional functionality includes item bank support in TIB and Test Authoring, as well as UI enhancements and fixes to XML generation in TSB. Note that this release includes an update to the APIs that is incompatible with earlier (R01.00.xx) releases of this code (in particular, TIB APIs). The following are the features implemented and bugs fixed since the last release:
-Key	Summary	Components Affected
-SB-1456	XML: Segment Unique ID should be different in different versions of the test	Test Authoring
-SB-1446	Blueprints-Forms-Item pools: Name of blueprint on blueprints have different format compare to items association	Test Authoring
-SB-1344	Change test package XML generation to match Test Authoring-produced test packages Task Order 2	Test Authoring, Test Spec Bank
-SB-1449	Test with one operational item specified as Field Test gives different errors	TDS (Student), Test Authoring
-SB-1458	TDS: Test is not opening with message "Unable to open a test"	TDS (Student), Test Authoring
-SB-1315	Test package publishing should allow for absence of some associated content resources	Test Item Bank
-2016-Feb-16 (SPECIAL RELEASE): R01.00.74
-R01.00.74-20160216- In this release, unused test cases were removed from SharedMultijar. Additionally, this release contains TDS performance improvements with changes to the following components:
-TDSDLL: One update was made to StudentDLL.java for a slow query when there is a large number of existing test results.This is the query that can be skipped if there is a single form.
-TDS (Student): The changes in student are primarily in a new package: tds.student.performance. Changes focus on reducing the number of calls from the application server to the database. Accomplished by replacing temporary tables with data structures, combining queries and caching.
-TDS (Proctor): Switched the database pool from c3p0 to HikariCP, a high performance pool.
+#### 2016-Feb-29: R02.00.00
+`R02.00.00-20160229` - This release features a major upgrade of Test Authoring and its components, as part of Smarter Balanced Task Orders 2 and 3: 1) [Test Authoring](https://github.com/SmarterApp/TestAuthoring), 2) [TSB](https://github.com/SmarterApp/TestSpecBank), 3) [TIB](https://github.com/SmarterApp/TestItemBank), 4) [TDSDLL](https://github.com/SmarterApp/TDSDLL), 5) [Itemselection](https://github.com/SmarterApp/ItemSelectionShell), 6) [Core Standards](https://github.com/SmarterApp/CoreStandards), 7) [ART](https://github.com/SmarterApp/ART) version updates, and 8) [Administrative](https://github.com/SmarterApp/Administrative) script updates. This additional functionality includes item bank support in TIB and Test Authoring, as well as UI enhancements and fixes to XML generation in TSB. Note that this release includes an update to the APIs that is incompatible with earlier (R01.00.xx) releases of this code (in particular, TIB APIs). The following are the features implemented and bugs fixed since the last release:
+
+|Key|Summary|Components Affected|
+|---|---|---|
+|SB-1456|XML: Segment Unique ID should be different in different versions of the test|Test Authoring|
+|SB-1446|Blueprints-Forms-Item pools: Name of blueprint on blueprints have different format compare to items association|Test Authoring|
+|SB-1344|Change test package XML generation to match Test Authoring-produced test packages Task Order 2|Test Authoring, Test Spec Bank|
+|SB-1449|Test with one operational item specified as Field Test gives different errors|TDS (Student), Test Authoring|
+|SB-1458|TDS: Test is not opening with message "Unable to open a test"|TDS (Student), Test Authoring|
+|SB-1315|Test package publishing should allow for absence of some associated content resources|Test Item Bank|
+
+#### 2016-Feb-16 (SPECIAL RELEASE): R01.00.74
+`R01.00.74-20160216` - In this release, unused test cases were removed from [SharedMultijar](https://github.com/SmarterApp/SharedMultijar). Additionally, this release contains TDS performance improvements with changes to the following components:
+1. [TDSDLL](https://github.com/SmarterApp/TDSDLL): One update was made to StudentDLL.java for a slow query when there is a large number of existing test results.This is the query that can be skipped if there is a single form.
+2. TDS ([Student](https://github.com/SmarterApp/Student)): The changes in student are primarily in a new package: tds.student.performance. Changes focus on reducing the number of calls from the application server to the database. Accomplished by replacing temporary tables with data structures, combining queries and caching.
+3. TDS ([Proctor](https://github.com/SmarterApp/Proctor)): Switched the database pool from c3p0 to HikariCP, a high performance pool.
+
 The following are the features implemented and bugs fixed since the last release:
-Key	Summary	Components Affected
-SB-1435	Remove unused test cases from code as they are deprecated and break the build	SharedMultiJar
-SB-622	Tutorial windows' Close button, is way up and tutorial window needs to be moved a little bit down	TDS (Student)
-FW-PERF	TDS Performance Improvements	TDSDLL, TDS (Student, Proctor)
-2015 Releases
-See 2015 Announcements and Releases
-2014 Releases
-See 2014 Announcements and Releases
+
+|Key|Summary|Components Affected|
+|---|---|---|
+|SB-1435|Remove unused test cases from code as they are deprecated and break the build|SharedMultiJar|
+|SB-622|Tutorial windows' Close button, is way up and tutorial window needs to be moved a little bit down|TDS (Student)|
+|FW-PERF|TDS Performance Improvements|TDSDLL, TDS (Student, Proctor)|
+
+#### 2015 Releases
+See [2015 Announcements and Releases]()
+
+#### 2014 Releases
+See [2014 Announcements and Releases]()
