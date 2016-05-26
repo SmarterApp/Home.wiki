@@ -10,7 +10,7 @@ A [General Discussion Forum](http://forum.opentestsystem.org/viewforum.php?f=19)
 
 ### Developer Resources
 
-* [SmarterApp Announcements and Releases (2016)](AnnouncementAndReleases2016)
+* [SmarterApp Announcements and Releases (2016)](Announcements-and-Releases-2016)
 * [SmarterApp Announcements and Releases (2014)]()
 * [SmarterApp Announcements and Releases (2015)]()
 * [Developer Quickstart Guide]()
