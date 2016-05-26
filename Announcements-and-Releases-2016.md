@@ -1,5 +1,3 @@
-#### Releases
-
 #### 2016-May-25: R02.00.03
 `R02.00.03-20160525` - This release introduces a new component named TDS Administration tool (TDS Admin), located in a new repository. The TDS Administration tool allows authorized users to manage students’ test opportunities. This software provides a web interface that allows for the selection of opportunities by SSID and/or Session ID, and apply a variety of functions to those opportunities. These functions include Extend grace period, Extend expiration date, Reopen, Restore, Reset, Invalidate, and Change segment permeability of test opportunities.
 
