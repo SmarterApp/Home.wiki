@@ -1,10 +1,30 @@
 ### SmarterApp Announcements and Releases (2016)
 
-Releases
+#### Releases
 
-2016-Apr-07: R02.00.02
+#### 2016-May-25: R02.00.03
+`R02.00.03-20160525` - This release introduces a new component named TDS Administration tool (TDS Admin), located in a new repository. The TDS Administration tool allows authorized users to manage students’ test opportunities. This software provides a web interface that allows for the selection of opportunities by SSID and/or Session ID, and apply a variety of functions to those opportunities. These functions include Extend grace period, Extend expiration date, Reopen, Restore, Reset, Invalidate, and Change segment permeability of test opportunities.
 
-R02.00.02-20160407 - This release contains multiple bug fixes and enhancements.
+This release also includes improvements to several stored procedures that are called by TDS Admin.
+
+Lastly, this release provides future support for importing test administration packages with new IAT (Item Authoring) features, while remaining backward compatible with legacy versions of those packages. The affected repositories in this release are:
+
+1. [TDSDLL](https://github.com/SmarterApp/TDSDLL)
+2. [TDSADMIN](https://github.com/SmarterApp/TDSAdmin) (new)
+
+The following are the enhancements implemented since the last release:
+
+| Key | Summary | Component Affected |
+| --- | ----- | ----- |
+| SB-1436 | TDS: Create TDS Administrative User Interface for managing assessments Task Order 17 | TDS DLL, TDSAdmin |
+| SB-1493 | TDS client_segmentproperties are not updated correctly after spec loading | TDS (Student), TDS DLL, Test Authoring |
+| SB-1494 | TDSDLL: TDS is missing a seed script for session._externs table | TDS (Proctor), TDS DLL |
+| SB-1498 | Some files are missing required AIR License headers | TDS (Proctor), TDS DLL |
+|SB-1497 | Add support for new, IAT-formatted Administrative Packages for TDS and TIS | TDS DLL, Test Integration |
+
+#### 2016-Apr-07: R02.00.02
+
+`R02.00.02-20160407` - This release contains multiple bug fixes and enhancements.
 1. TDSDLL: Practice test is shown as completed immediately after you open the test.
 2. TDS (Student): Student cannot log in proctor created session in case Student server and TDS mysql database run on servers with local date in different time zones.
 Get date/time from correct sources: database for queries/comparison, local server for latency logging
