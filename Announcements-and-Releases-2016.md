@@ -78,7 +78,18 @@ The following are the features implemented and bugs fixed since the last release
 |SB-1479|CoreStandards:mysql Datasource is not configured to support idle connections check|CoreStandards|
 
 #### 2016-Feb-29: R02.00.00
-`R02.00.00-20160229` - This release features a major upgrade of Test Authoring and its components, as part of Smarter Balanced Task Orders 2 and 3: 1) [Test Authoring](https://github.com/SmarterApp/TestAuthoring), 2) [TSB](https://github.com/SmarterApp/TestSpecBank), 3) [TIB](https://github.com/SmarterApp/TestItemBank), 4) [TDSDLL](https://github.com/SmarterApp/TDSDLL), 5) [Itemselection](https://github.com/SmarterApp/ItemSelectionShell), 6) [Core Standards](https://github.com/SmarterApp/CoreStandards), 7) [ART](https://github.com/SmarterApp/ART) version updates, and 8) [Administrative](https://github.com/SmarterApp/Administrative) script updates. This additional functionality includes item bank support in TIB and Test Authoring, as well as UI enhancements and fixes to XML generation in TSB. Note that this release includes an update to the APIs that is incompatible with earlier (R01.00.xx) releases of this code (in particular, TIB APIs). The following are the features implemented and bugs fixed since the last release:
+`R02.00.00-20160229` - This release features a major upgrade of Test Authoring and its components, as part of Smarter Balanced Task Orders 2 and 3: 
+
+1. [Test Authoring](https://github.com/SmarterApp/TestAuthoring)
+2. [TSB](https://github.com/SmarterApp/TestSpecBank)
+3. [TIB](https://github.com/SmarterApp/TestItemBank)
+4. [TDSDLL](https://github.com/SmarterApp/TDSDLL)
+5. [Itemselection](https://github.com/SmarterApp/ItemSelectionShell)
+6. [Core Standards](https://github.com/SmarterApp/CoreStandards)
+7. [ART](https://github.com/SmarterApp/ART) version updates
+8. [Administrative](https://github.com/SmarterApp/Administrative) script updates. 
+
+This additional functionality includes item bank support in TIB and Test Authoring, as well as UI enhancements and fixes to XML generation in TSB. Note that this release includes an update to the APIs that is incompatible with earlier (R01.00.xx) releases of this code (in particular, TIB APIs). The following are the features implemented and bugs fixed since the last release:
 
 |Key|Summary|Components Affected|
 |---|---|---|
