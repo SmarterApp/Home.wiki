@@ -45,103 +45,148 @@
 |SB-1420|Fix Configs data script to be compatible with new table structure released thru SB-1277|TDSDLL|
 
 #### 2015-Sep-24 (SPECIAL RELEASE)
-`R01.00.68-20150924` - This release contains corrections in the itembank test package loader stored procedures in TDSDLL.
-Key	Summary	Components Affected
-SB-1412	Fix Incorrect Version of Test Package Loader Code	TDSDLL
+`R01.00.68-20150924` - This release contains corrections in the itembank test package loader stored procedures in [TDSDLL](https://github.com/SmarterApp/TDSDLL).
+
+|Key|Summary|Components Affected|
+|---|---|---|
+|SB-1412|Fix Incorrect Version of Test Package Loader Code|TDSDLL|
 
 #### 2015-Sep-18 (SPECIAL RELEASE)
-`R01.00.67-20150918` - This release has fixes for dependency version conflicts. 1) Test Authoring and 2) ART repositories have a fix for a build dependency conflict with 3) TSB (testspecbank-client); 4) TDS (Student) has a fix for IRIS dependency conflict with student release version.
+`R01.00.67-20150918` - This release has fixes for dependency version conflicts. 
+1. [Test Authoring](https://github.com/SmarterApp/TestAuthoring)
+2. [ART](https://github.com/SmarterApp/ART) repositories have a fix for a build dependency conflict with
+3. [TSB](https://github.com/SmarterApp/TestSpecBank) (testspecbank-client)
+4. TDS ([Student](https://github.com/SmarterApp/Student)) has a fix for IRIS dependency conflict with student release version.
 
 #### 2015-Sep-04 (SPECIAL RELEASE)
-`R01.00.66-20150904` - This release has the multiple bug fixes. 1) Test Authoring has a fix for a build dependency conflict with testspecbank-client; 2) TSB has a fix for a similar package build failure; 3) TDSDLL has an update for the itembank loader stored procedure; and 4) TDS (Student) has a cosmetic fix for a header overlap. The following are the bug fixes on TDS DLL and Student:
-Key	Summary	Components Affected
-SB-1401	Ensure obsolete test data is cleaned-up when loading new test package	TDS DLL
-SB-1408	TDS: Practice Tests: Header of the page overlapping item	TDS (Student)
+`R01.00.66-20150904` - This release has the multiple bug fixes.
+1. [Test Authoring](https://github.com/SmarterApp/TestAuthoring) has a fix for a build dependency conflict with testspecbank-client
+2. [TSB](https://github.com/SmarterApp/TestSpecBank) has a fix for a similar package build failure
+3. [TDSDLL](https://github.com/SmarterApp/TDSDLL) has an update for the itembank loader stored procedure
+4. TDS ([Student](https://github.com/SmarterApp/Student)) has a cosmetic fix for a header overlap. The following are the bug fixes on TDS DLL and Student:
+
+|Key|Summary|Components Affected|
+|---|---|---|
+|SB-1401|Ensure obsolete test data is cleaned-up when loading new test package|TDS DLL|
+|SB-1408|TDS: Practice Tests: Header of the page overlapping item|TDS (Student)|
 
 #### 2015-Aug-14 (SPECIAL RELEASE)
-`R01.00.65-20150814` - This release contains updated README.md file and following code updates in TIS.
-Modified TISExtender.ShouldScore method to only score the test if it's not a reset and there are no items that need scoring (operational, selected, not dropped, not marked as notForScoring)
-Changed the way assessmentVersion value is derived for combo tests. It will now be an ordered, pipe-delimited string of the assessmentVersion values from all components currently included in the combo.
-Added sample Summative test configuration to \TDSQAService\OSS.TIS\SQL\TISDB\2_Configuration.sql. Includes project mapping and combo mapping. Does not include project settings.
+`R01.00.65-20150814` - This release contains updated README.md file and following code updates in [TIS](https://github.com/SmarterApp/TestIntegrationSystem).
+1. Modified TISExtender.ShouldScore method to only score the test if it's not a reset and there are no items that need scoring (operational, selected, not dropped, not marked as notForScoring)
+2. Changed the way assessmentVersion value is derived for combo tests. It will now be an ordered, pipe-delimited string of the assessmentVersion values from all components currently included in the combo.
+3. Added sample Summative test configuration to \TDSQAService\OSS.TIS\SQL\TISDB\2_Configuration.sql. Includes project mapping and combo mapping. Does not include project settings.
 
 #### 2015-Aug-10 (SPECIAL RELEASE)
-`R01.00.64-20150810` - This release contains two changes in ART: (1) Change data warehouse student registration extract field ResponsibleInstitutionIdentifier to ResponsibleSchoolldentifier; (2) Upload Accommodations fix.
-Key	Summary	Components Affected
-SB-1189	ART Upload Accommodations: Invalid value error messages displayed for correct values for Accommodation upload	Admin and Reg Tools (ART)
-SB-1404	ART: Need to change data warehouse student registration CSV extract file output field ResponsibleInstitutionIdentifier to ResponsibleSchoolldentifier	Admin and Reg Tools (ART)
+`R01.00.64-20150810` - This release contains two changes in [ART](https://github.com/SmarterApp/ART)
+1. Change data warehouse student registration extract field ResponsibleInstitutionIdentifier to ResponsibleSchoolldentifier
+2. Upload Accommodations fix.
+
+|Key|Summary|Components Affected|
+|---|---|---|
+|SB-1189|ART Upload Accommodations: Invalid value error messages displayed for correct values for Accommodation upload|Admin and Reg Tools (ART)|
+|SB-1404|ART: Need to change data warehouse student registration CSV extract file output field ResponsibleInstitutionIdentifier to ResponsibleSchoolldentifier|Admin and Reg Tools (ART)|
 
 #### 2015-Aug-05 (SPECIAL RELEASE)
-`R01.00.63-20150805` - This release contains multiple bug fixes in 1) ART 2) TDS (Student) 3) Itemrenderer and 4) TDSDLL. Major new features are initial support for UAAG in ART, and ART support for upload of multivalued attributes. Many cosmetic TDS Student enhancements are also included. The following are the features implemented and bugs fixed since the last release:
-Key	Summary	Components Affected
-SB-1237	ART accommodation file uploads should be enhanced to support multivalued attributes	Admin and Reg Tools (ART)
-SB-1331	New NEDS and NEA codes and labels requested by Smarter Balanced (UAAG)	Admin and Reg Tools (ART)
-SB-1397	New NEDS codes requested by Smarter Balanced for TDS	TDS (Proctor)
-SB-1373	TDS Practice Test There are discrepancies seen between proprietary and OSS practice test	TDS (Proctor)
-SB-350	Spanish test "Settings" Page and "Is this your test" page are appearing in English language	TDS (Student)
-SB-1167	TDS Volume icon appears for presentations in Tests but has no functionality	TDS (Student)
-SB-1393	TDS Practice Tests The audio button for audio glossaries is not working as expected	TDS (Student)
-SB-1395	TDS Practice Tests When language is selected as Braille the space between the two sentences (or lines or sometimes between formulas and text in one line) in an item is less than it is displayed in proprietary	TDS (Student)
-SB-1399	TDS Practice Tests G7 Math Performance Task is not working	TDS (Student)
-SB-1400	TDS Practice Test There are changes in setting which should be implemented	TDS (Student)
+`R01.00.63-20150805` - This release contains multiple bug fixes in
+1. [ART](https://github.com/SmarterApp/ART)
+2. TDS ([Student](https://github.com/SmarterApp/Student))
+3. [Itemrenderer](https://github.com/SmarterApp/ItemRenderer)
+4. [TDSDLL](https://github.com/SmarterApp/TDSDLL)
+
+Major new features are initial support for UAAG in ART, and ART support for upload of multivalued attributes. Many cosmetic TDS Student enhancements are also included. The following are the features implemented and bugs fixed since the last release:
+
+|Key|Summary|Components Affected|
+|---|---|---|
+|SB-1237|ART accommodation file uploads should be enhanced to support multivalued attributes|Admin and Reg Tools (ART)|
+|SB-1331|New NEDS and NEA codes and labels requested by Smarter Balanced (UAAG)|Admin and Reg Tools (ART)|
+|SB-1397|New NEDS codes requested by Smarter Balanced for TDS|TDS (Proctor)|
+|SB-1373|TDS Practice Test There are discrepancies seen between proprietary and OSS practice test|TDS (Proctor)|
+|SB-350|Spanish test "Settings" Page and "Is this your test" page are appearing in English language|TDS (Student)|
+|SB-1167|TDS Volume icon appears for presentations in Tests but has no functionality|TDS (Student)|
+|SB-1393|TDS Practice Tests The audio button for audio glossaries is not working as expected|TDS (Student)|
+|SB-1395|TDS Practice Tests When language is selected as Braille the space between the two sentences (or lines or sometimes between formulas and text in one line) in an item is less than it is displayed in proprietary|TDS (Student)|
+|SB-1399|TDS Practice Tests G7 Math Performance Task is not working|TDS (Student)|
+|SB-1400|TDS Practice Test There are changes in setting which should be implemented|TDS (Student)|
 
 #### 2015-Jul-24 (SPECIAL RELEASE)
-`R01.00.62-20150724` - This release contains a script for loading externally-authored Test Registration packages into TSB (for further loading into ART), as well as an updated Deployment Guide, all in the Administrative repository. Additionally, a release of the TSB repository is provided to account for the updated README.
+`R01.00.62-20150724` - This release contains a script for loading externally-authored Test Registration packages into TSB (for further loading into ART), as well as an updated Deployment Guide, all in the [Administrative](https://github.com/SmarterApp/Administrative) repository. Additionally, a release of the [TSB](https://github.com/SmarterApp/TestSpecBank) repository is provided to account for the updated README.
 
 #### 2015-Jul-15 (SPECIAL RELEASE)
-`R01.00.61-20150715` - This release contains multiple bug fixes in 1) ART 2) TDS (Student) 3) TDS (Proctor) 4) THSS 5) Itemrenderer 6) TDSDLL 7) SharedMultijar . The following are the features implemented and bugs fixed since the last release:
-Key	Summary	Components Affected
-SB-982	ART: Add/ Modify schedule information: The no of scheduled students displayed within the schedule summary is incorrect	Admin and Reg Tools (ART)
-SB-1379	ART: Add/Modify Schedule Results: The user information is not displayed correctly within the schedule if time periods are not entered	Admin and Reg Tools (ART)
-SB-1380	ART: Add/ Modify Schedule Results: The choose seat functionality within edit schedule summary is not working correctly	Admin and Reg Tools (ART)
-SB-1381	ART: Add/ Modify Schedule Results The Institution and District level user when creates a schedule, the schedule results are not showing up	Admin and Reg Tools (ART)
-SB-1376	ART: Add/Modify schedule information Not able to add schedule rules within edit schedule information	Admin and Reg Tools (ART)
-SB-1218	ART: Add/Modify Assessment Info The date changes to one day back when using any operators for Implicit Eligibility	Admin and Reg Tools (ART)
-SB-1232	ART: Add/ Modify Schedule Information The state level user is able to see the tests from other states when Type is selected as "Assessment" within schedule rules	Admin and Reg Tools (ART)
-SB-1233	ART: Add/Modify Schedule results The edit schedule summary displays incorrect Scheduled and available seats	Admin and Reg Tools (ART)
-SB-1234	ART: Add/Modify Schedule results While adding a student, the entry grade level drop down does not work properly	Admin and Reg Tools (ART)
-SB-1343	NumberFormatException while publishing the Content with blank maxChoices value	Content Uploader, Item Renderer
-SB-1120	ItemRenderer: Broken support for closed captioning (VTT file)	Item Renderer
-SB-1327	IRIS crashes on certain inputs	IRiS (Student.library), TeacherHandScoreSys
-SB-792	TDS When TA proctor ends session by clicking on Stop Session, the student gets wrong error message	TDS(Student)
-SB-1029	TDS: Unable to play ASL videos on Windows (Chrome browser) and MacOS	TDS(Student)
-SB-1084	TDS(Student): When test is paused by TA, student gets a wrong message	TDS(Student)
-SB-1350	TDS Student: Update Diagnostics page	TDS(Student)
-SB-1353	TDS:Student: Error content loading due to an invalid server certificate	TDS(Student)
-SB-1364	TDS: Student: Print Page outputs a blank page	TDS(Student)
-SB-1377	TDS:Student Front End: Sound setting sliders are not working	TDS(student)
-SB-1245	Integrate Dictionary tool for the student	TDS(Student)
-SB-1372	TDS (Proctor) : Proctor : System displays 2 windows for Proctor Timeout	TDS(Proctor)
-SB-1374	THSS: Update to latest version	TeacherHandScoreSys
+`R01.00.61-20150715` - This release contains multiple bug fixes in
+1. [ART](https://github.com/SmarterApp/ART)
+2. TDS ([Student](https://github.com/SmarterApp/Student))
+3. TDS ([Proctor](https://github.com/SmarterApp/Proctor))
+4. [THSS](https://github.com/SmarterApp/THSS)
+5. [Itemrenderer](https://github.com/SmarterApp/ItemRenderer)
+6. [TDSDLL](https://github.com/SmarterApp/TDSDLL)
+7. [SharedMultijar](https://github.com/SmarterApp/SharedMultijar)
+
+The following are the features implemented and bugs fixed since the last release:
+
+|Key|Summary|Components Affected|
+|---|---|---|
+|SB-982|ART: Add/ Modify schedule information: The no of scheduled students displayed within the schedule summary is incorrect|Admin and Reg Tools (ART)|
+|SB-1379|ART: Add/Modify Schedule Results: The user information is not displayed correctly within the schedule if time periods are not entered|Admin and Reg Tools (ART)|
+|SB-1380|ART: Add/ Modify Schedule Results: The choose seat functionality within edit schedule summary is not working correctly|Admin and Reg Tools (ART)|
+|SB-1381|ART: Add/ Modify Schedule Results The Institution and District level user when creates a schedule, the schedule results are not showing up|Admin and Reg Tools (ART)|
+|SB-1376|ART: Add/Modify schedule information Not able to add schedule rules within edit schedule information|Admin and Reg Tools (ART)|
+|SB-1218|ART: Add/Modify Assessment Info The date changes to one day back when using any operators for Implicit Eligibility|Admin and Reg Tools (ART)|
+|SB-1232|ART: Add/ Modify Schedule Information The state level user is able to see the tests from other states when Type is selected as "Assessment" within schedule rules|Admin and Reg Tools (ART)|
+|SB-1233|ART: Add/Modify Schedule results The edit schedule summary displays incorrect Scheduled and available seats|Admin and Reg Tools (ART)|
+|SB-1234|ART: Add/Modify Schedule results While adding a student, the entry grade level drop down does not work properly|Admin and Reg Tools (ART)|
+|SB-1343|NumberFormatException while publishing the Content with blank maxChoices value|Content Uploader, Item Renderer|
+|SB-1120|ItemRenderer: Broken support for closed captioning (VTT file)|Item Renderer|
+|SB-1327|IRIS crashes on certain inputs|IRiS (Student.library), TeacherHandScoreSys|
+|SB-792|TDS When TA proctor ends session by clicking on Stop Session, the student gets wrong error message|TDS(Student)|
+|SB-1029|TDS: Unable to play ASL videos on Windows (Chrome browser) and MacOS|TDS(Student)|
+|SB-1084|TDS Student: When test is paused by TA, student gets a wrong message|TDS(Student)|
+|SB-1350|TDS Student: Update Diagnostics page|TDS(Student)|
+|SB-1353|TDS Student: Error content loading due to an invalid server certificate|TDS(Student)|
+|SB-1364|TDS Student: Print Page outputs a blank page|TDS(Student)|
+|SB-1377|TDS Student Front End: Sound setting sliders are not working|TDS(student)|
+|SB-1245|Integrate Dictionary tool for the student|TDS(Student)|
+|SB-1372|TDS (Proctor) : Proctor : System displays 2 windows for Proctor Timeout|TDS(Proctor)|
+|SB-1374|THSS: Update to latest version|TeacherHandScoreSys|
 
 #### 2015-Jul-10 (SPECIAL RELEASE)
 `R01.00.60-20150710` - In this release, five new projects have been made public, and an updated Deployment Guide has been released.
-Mobile Secure Browser-Chrome
-Mobile Secure Browser-iOS
-Computer Adaptive Testing Simulator
-Dictionary
-Administrative contains the updated Guide, with updated sections on Dictionary, Student Report Processor, and CAT Simulator sections.
+1. [Mobile Secure Browser-Chrome](https://github.com/SmarterApp/MobileSecureBrowser-Chrome)
+2. [Mobile Secure Browser-iOS](https://github.com/SmarterApp/MobileSecureBrowser-iOS)
+3. [Computer Adaptive Testing Simulator](https://github.com/SmarterApp/CAT)
+4. [Dictionary](https://github.com/SmarterApp/Dictionary)
+5. [Administrative](https://github.com/SmarterApp/Administrative) contains the updated Guide, with updated sections on Dictionary, Student Report Processor, and CAT Simulator sections.
+
 The new repositories' details are documented in the README file.
 
 #### 2015-Jul-02 (SPECIAL RELEASE)
-`R01.00.59-20150702` - This release's major features relate to web accessibility, specifically support for WCAG 2.0 in the TDS Student application. Furthermore it 1contains multiple bug fixes in 1) TDSDLL 2) SharedMultijar 3) Itemrenderer 4) Itemselection and 5) TDS (Student). The following are the features implemented and bugs fixed since the previous release:
-Key	Summary	Components Affected
-SB-310	Student session was not paused after TA browser was abruptly closed by power shutdown or closed from task manager	TDS(Student)
-SB-664	Braille: As a Guest user, many buttons / select dropdowns, are either not clickable or not selectable	TDS(Student)
-SB-1054	Braille: JAWS is out of sync with 'Test Instructions and Help' page	TDS(Student)
-SB-1055	Braille: After answering the EQ item, tester couldn't tab over the menu buttons	TDS(Student)
-SB-1108	Print Icon option is not displayed inside test for Emboss	TDS(Student)
-SB-1258	Braille: 'Enter' key not working for few buttons on different pages in Braille test	TDS(Student)
-SB-1320	Student login page is partially displayed	TDS(Student)
-SB-1333	Updated Student Front End code for Accessibility features	TDS(Student)
-SB-1340	Front End: Sound setting sliders are not visible	TDS(Student)
-SB-1342	Front End: Pausing test when at review mode is not functional	TDS(Student)
-SB-1352	Front End: Mark review flap is not functional	TDS(Student)
-SB-1359	MS items behave like MC items	TDS(Student)
-SB-1362	No voice is heard when clicking on TTS green button.	TDS(Student)
-SB-1346	Eliminate tricycle image from Student and Proctor	TDS(Student)
-SB-1291	Improve performance under load	TDS (Proctor),TDS (Student)
-SB-1360	Add license headers to student and blackbox javascript files	Item Renderer, TDS (Student)
-SB-685	TA Proctor does not time out after 20 mins	TDS (proctor)
+`R01.00.59-20150702` - This release's major features relate to web accessibility, specifically support for WCAG 2.0 in the TDS Student application. Furthermore it contains multiple bug fixes in
+1. [TDSDLL](https://github.com/SmarterApp/TDSDLL)
+2. [SharedMultijar](https://github.com/SmarterApp/SharedMultijar)
+3. [Itemrenderer](https://github.com/SmarterApp/Itemrenderer)
+4. [Itemselection](https://github.com/SmarterApp/ItemSelection)
+5. TDS ([Student](https://github.com/SmarterApp/Student)).
+
+The following are the features implemented and bugs fixed since the previous release:
+
+|Key|Summary|Components Affected|
+|---|---|---|
+|SB-310|Student session was not paused after TA browser was abruptly closed by power shutdown or closed from task manager|TDS(Student)|
+|SB-664|Braille: As a Guest user, many buttons / select dropdowns, are either not clickable or not selectable|TDS(Student)|
+|SB-1054|Braille: JAWS is out of sync with 'Test Instructions and Help' page|TDS(Student)|
+|SB-1055|Braille: After answering the EQ item, tester couldn't tab over the menu buttons|TDS(Student)|
+|SB-1108|Print Icon option is not displayed inside test for Emboss|TDS(Student)|
+|SB-1258|Braille: 'Enter' key not working for few buttons on different pages in Braille test|TDS(Student)|
+|SB-1320|Student login page is partially displayed|TDS(Student)|
+|SB-1333|Updated Student Front End code for Accessibility features|TDS(Student)|
+|SB-1340|Front End: Sound setting sliders are not visible|TDS(Student)|
+|SB-1342|Front End: Pausing test when at review mode is not functional|TDS(Student)|
+|SB-1352|Front End: Mark review flap is not functional|TDS(Student)|
+|SB-1359|MS items behave like MC items|TDS(Student)|
+|SB-1362|No voice is heard when clicking on TTS green button.|TDS(Student)|
+|SB-1346|Eliminate tricycle image from Student and Proctor|TDS(Student)|
+|SB-1291|Improve performance under load|TDS (Proctor),TDS (Student)|
+|SB-1360|Add license headers to student and blackbox javascript files|Item Renderer, TDS (Student)|
+|SB-685|TA Proctor does not time out after 20 mins|TDS (proctor)|
 
 #### 2015-Jun-25 (SPECIAL RELEASE)
 `R01.00.58-20150625` - This release contains multiple bug fixes in 1) ART 2) TDS (Student) and 3) TIS. The following are the features implemented and bugs fixed since the last release
