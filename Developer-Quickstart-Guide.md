@@ -1,4 +1,3 @@
-## Developer Quickstart Guide
 Follow these instructions the first time you set up your machine for Java development. The SmarterApp source was developed primarily using the following tools:
 
 * Spring Tool Suite (STS) IDE
