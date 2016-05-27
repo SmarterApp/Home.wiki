@@ -33,6 +33,7 @@
 
 #### 2015-Oct-21 (SPECIAL RELEASE)
 `R01.00.69-20151021` - This release contains multiple bug fixes in:
+
 1. [ART](https://github.com/SmarterApp/ART)
 2. [TDSDLL](https://github.com/SmarterApp/TDSDLL)
 3. Dependency version updates on [Test Authoring](https://github.com/SmarterApp/TestAuthoring)
@@ -52,7 +53,8 @@
 |SB-1412|Fix Incorrect Version of Test Package Loader Code|TDSDLL|
 
 #### 2015-Sep-18 (SPECIAL RELEASE)
-`R01.00.67-20150918` - This release has fixes for dependency version conflicts. 
+`R01.00.67-20150918` - This release has fixes for dependency version conflicts.
+
 1. [Test Authoring](https://github.com/SmarterApp/TestAuthoring)
 2. [ART](https://github.com/SmarterApp/ART) repositories have a fix for a build dependency conflict with
 3. [TSB](https://github.com/SmarterApp/TestSpecBank) (testspecbank-client)
@@ -60,6 +62,7 @@
 
 #### 2015-Sep-04 (SPECIAL RELEASE)
 `R01.00.66-20150904` - This release has the multiple bug fixes.
+
 1. [Test Authoring](https://github.com/SmarterApp/TestAuthoring) has a fix for a build dependency conflict with testspecbank-client
 2. [TSB](https://github.com/SmarterApp/TestSpecBank) has a fix for a similar package build failure
 3. [TDSDLL](https://github.com/SmarterApp/TDSDLL) has an update for the itembank loader stored procedure
@@ -72,12 +75,14 @@
 
 #### 2015-Aug-14 (SPECIAL RELEASE)
 `R01.00.65-20150814` - This release contains updated README.md file and following code updates in [TIS](https://github.com/SmarterApp/TestIntegrationSystem).
+
 1. Modified TISExtender.ShouldScore method to only score the test if it's not a reset and there are no items that need scoring (operational, selected, not dropped, not marked as notForScoring)
 2. Changed the way assessmentVersion value is derived for combo tests. It will now be an ordered, pipe-delimited string of the assessmentVersion values from all components currently included in the combo.
 3. Added sample Summative test configuration to \TDSQAService\OSS.TIS\SQL\TISDB\2_Configuration.sql. Includes project mapping and combo mapping. Does not include project settings.
 
 #### 2015-Aug-10 (SPECIAL RELEASE)
 `R01.00.64-20150810` - This release contains two changes in [ART](https://github.com/SmarterApp/ART)
+
 1. Change data warehouse student registration extract field ResponsibleInstitutionIdentifier to ResponsibleSchoolldentifier
 2. Upload Accommodations fix.
 
@@ -88,6 +93,7 @@
 
 #### 2015-Aug-05 (SPECIAL RELEASE)
 `R01.00.63-20150805` - This release contains multiple bug fixes in
+
 1. [ART](https://github.com/SmarterApp/ART)
 2. TDS ([Student](https://github.com/SmarterApp/Student))
 3. [Itemrenderer](https://github.com/SmarterApp/ItemRenderer)
@@ -113,6 +119,7 @@ Major new features are initial support for UAAG in ART, and ART support for uplo
 
 #### 2015-Jul-15 (SPECIAL RELEASE)
 `R01.00.61-20150715` - This release contains multiple bug fixes in
+
 1. [ART](https://github.com/SmarterApp/ART)
 2. TDS ([Student](https://github.com/SmarterApp/Student))
 3. TDS ([Proctor](https://github.com/SmarterApp/Proctor))
@@ -150,6 +157,7 @@ The following are the features implemented and bugs fixed since the last release
 
 #### 2015-Jul-10 (SPECIAL RELEASE)
 `R01.00.60-20150710` - In this release, five new projects have been made public, and an updated Deployment Guide has been released.
+
 1. [Mobile Secure Browser-Chrome](https://github.com/SmarterApp/MobileSecureBrowser-Chrome)
 2. [Mobile Secure Browser-iOS](https://github.com/SmarterApp/MobileSecureBrowser-iOS)
 3. [Computer Adaptive Testing Simulator](https://github.com/SmarterApp/CAT)
@@ -160,6 +168,7 @@ The new repositories' details are documented in the README file.
 
 #### 2015-Jul-02 (SPECIAL RELEASE)
 `R01.00.59-20150702` - This release's major features relate to web accessibility, specifically support for WCAG 2.0 in the TDS Student application. Furthermore it contains multiple bug fixes in
+
 1. [TDSDLL](https://github.com/SmarterApp/TDSDLL)
 2. [SharedMultijar](https://github.com/SmarterApp/SharedMultijar)
 3. [Itemrenderer](https://github.com/SmarterApp/Itemrenderer)
