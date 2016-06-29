@@ -198,78 +198,126 @@ The following are the features implemented and bugs fixed since the previous rel
 |SB-685|TA Proctor does not time out after 20 mins|TDS (proctor)|
 
 #### 2015-Jun-25 (SPECIAL RELEASE)
-`R01.00.58-20150625` - This release contains multiple bug fixes in 1) ART 2) TDS (Student) and 3) TIS. The following are the features implemented and bugs fixed since the last release
-Key	Summary	Components Affected
-SB-996	ART participation Reports The Opted out functionality is not working as expected	Admin and Reg Tools (ART)
-SB-1095	ART Participation Reports is completely broken	Admin and Reg Tools (ART)
-SB-1118	NCES IDs should permit letters	Admin and Reg Tools (ART)
-SB-1153	ART Participation Report The total no. of students displayed within the participation report does not match the total no. of students displayed within create/modify students	Admin and Reg Tools (ART)
-SB-1169	ART Add/Modify Students The non-participant option is not available for all the students with "Not started" status	Admin and Reg Tools (ART)
-SB-1208	ART Create/Modify Students Student is able to view the assessments that he is not eligible for after modifying state	Admin and Reg Tools (ART)
-SB-1212	Cannot undo non-participant status from the UI	Admin and Reg Tools (ART)
-SB-1220	ART Add/Modify Assessment Info The Operators change automatically for Implicit Eligibility Rules. (operators like < or>)	Admin and Reg Tools (ART)
-SB-1221	ART TDS integration The tests with non-participant status do appear at student interface	Admin and Reg Tools (ART)
-SB-1346	Eliminate tricycle image from Student and Proctor	TDS (Student, Proctor)
-SB-1347	ART Participation Reports The participation report is broken for group of districts and group of Institutions.	Admin and Reg Tools (ART)
-SB-1348	ART Participation report More than one opportunity when selected in participation report do not show the correct results for summary and detail report	Admin and Reg Tools (ART)
-SB-1349	ART Participation Report The test name drop down within the summary and detail section is blank for newly created users.	Admin and Reg Tools (ART)
-SB-1354	Loading Test Configs into Teacher Integration System	Test Integration System
+`R01.00.58-20150625` - This release contains multiple bug fixes in
+
+1. [ART](https://github.com/SmarterApp/ART)
+2. TDS ([Student](https://github.com/SmarterApp/Student))
+3. [TIS](https://github.com/SmarterApp/TIS)
+
+The following are the features implemented and bugs fixed since the last release
+
+|Key|Summary|Components Affected|
+|---|---|---|
+|SB-996|ART participation Reports The Opted out functionality is not working as expected|Admin and Reg Tools (ART)|
+|SB-1095|ART Participation Reports is completely broken|Admin and Reg Tools (ART)|
+|SB-1118|NCES IDs should permit letters|Admin and Reg Tools (ART)|
+|SB-1153|ART Participation Report The total no. of students displayed within the participation report does not match the total no. of students displayed within create/modify students|Admin and Reg Tools (ART)|
+|SB-1169|ART Add/Modify Students The non-participant option is not available for all the students with "Not started" status|Admin and Reg Tools (ART)|
+|SB-1208|ART Create/Modify Students Student is able to view the assessments that he is not eligible for after modifying state|Admin and Reg Tools (ART)|
+|SB-1212|Cannot undo non-participant status from the UI|Admin and Reg Tools (ART)|
+|SB-1220|ART Add/Modify Assessment Info The Operators change automatically for Implicit Eligibility Rules. (operators like < or>)|Admin and Reg Tools (ART)|
+|SB-1221|ART TDS integration The tests with non-participant status do appear at student interface|Admin and Reg Tools (ART)|
+|SB-1346|Eliminate tricycle image from Student and Proctor|TDS (Student, Proctor)|
+|SB-1347|ART Participation Reports The participation report is broken for group of districts and group of Institutions.|Admin and Reg Tools (ART)|
+|SB-1348|ART Participation report More than one opportunity when selected in participation report do not show the correct results for summary and detail report|Admin and Reg Tools (ART)|
+|SB-1349|ART Participation Report The test name drop down within the summary and detail section is blank for newly created users.|Admin and Reg Tools (ART)|
+|SB-1354|Loading Test Configs into Teacher Integration System|Test Integration System|
 
 #### 2015-Jun-05 (SPECIAL RELEASE)
-`R01.00.57-20150605` - This release contains bug fixes in 1) TDSDLL, which fixes a report processor issue, and 2) TDS (Student) and ItemScoring which gives TIS the ability to score un-scored MC/MS items.
-Key	Summary	Components Affected
-SB-1330	Ampersand in institution title is breaking Student Report Processor	Student Report Processor
-SB-1328	Un-scored MC/MS items need to be able to be post-scored by TIS	Item Scoring
+`R01.00.57-20150605` - This release contains bug fixes in
+
+1. [TDSDLL](https://github.com/SmarterApp/TDSDLL), which fixes a report processor issue
+2. TDS ([Student](https://github.com/SmarterApp/Student))
+3. [ItemScoring](https://github.com/SmarterApp/ItemScoring) which gives TIS the ability to score un-scored MC/MS items.
+
+|Key|Summary|Components Affected|
+|---|---|---|
+|SB-1330|Ampersand in institution title is breaking Student Report Processor|Student Report Processor|
+|SB-1328|Un-scored MC/MS items need to be able to be post-scored by TIS|Item Scoring|
 
 #### 2015-May-29 (SPECIAL RELEASE)
-`R01.00.56-20150529` - This release contains multiple bug fixes in: 1) ART 2) TIB 3) Itemrenderer 4) TDSDLL 5) Itemscoring 6) Studentreportprocessor 7) TIS 8) TDS (PROCTOR) 9) OPENAM12 and 10) Sharedcode. The following are the features implemented and bugs fixed since the last release
-Key	Summary	Components Affected
-SB-1314	ART C/M Students Character limit for Other accommodation should be 90	Admin and Reg Tools (ART)
-SB-736	Jurisdictional Behavior for Users Still Broken	Admin and Reg Tools (ART)
-SB-978	ART C/M Students Unknown Application Error	Admin and Reg Tools (ART)
-SB-1321	Iris sample page has 404 error code for webaudio-worker.js	IRiS (Student.library), Item Renderer
-SB-1269	Item scoring can return incorrect results under certain error conditions	Item Scoring
-SB-1308	Remove instances of ETS/SB Help Desk contact info from source and production	OpenAM
-SB-1318	Need to populate assessmentType, academicYear, assessmentVersion into the TDS XML	Student Report Processor, TDS DLL
-SB-1326	Incorrect date format for birthdate in TRT XML	TDS DLL, Student Report Processor
-SB-1309	Queue processing is not progressing in StudentReportProcessor in some cases	Student Report Processor
-SB-1311	intendedgrade, mingrade, maxgrade should not be required for stimuli	Test Item Bank
-SB-1281	Show Other Accommodation in Proctor Interface	TDS (Proctor)
+`R01.00.56-20150529` - This release contains multiple bug fixes in:
+
+1. [ART](https://github.com/SmarterApp/ART)
+2. [TIB](https://github.com/SmarterApp/TestItemBank)
+3. [Itemrenderer](https://github.com/SmarterApp/ItemRenderer)
+4. [TDSDLL](https://github.com/SmarterApp/TDSDLL)
+5. [Itemscoring](https://github.com/SmarterApp/ItemScoring)
+6. [Studentreportprocessor](https://github.com/SmarterApp/Studentreportprocessor)
+7. [TIS](https://github.com/SmarterApp/TIS)
+8. TDS ([PROCTOR](https://github.com/SmarterApp/Proctor))
+9. [OPENAM12](https://github.com/SmarterApp/OpenAM)
+10. [Sharedcode](https://github.com/SmarterApp/Sharedcode)
+
+The following are the features implemented and bugs fixed since the last release
+
+|Key|Summary|Components Affected|
+|---|---|---|
+|SB-1314|ART C/M Students Character limit for Other accommodation should be 90|Admin and Reg Tools (ART)|
+|SB-736|Jurisdictional Behavior for Users Still Broken|Admin and Reg Tools (ART)|
+|SB-978|ART C/M Students Unknown Application Error|Admin and Reg Tools (ART)|
+|SB-1321|Iris sample page has 404 error code for webaudio-worker.js|IRiS (Student.library), Item Renderer|
+|SB-1269|Item scoring can return incorrect results under certain error conditions|Item Scoring|
+|SB-1308|Remove instances of ETS/SB Help Desk contact info from source and production|OpenAM|
+|SB-1318|Need to populate assessmentType, academicYear, assessmentVersion into the TDS XML|Student Report Processor, TDS DLL|
+|SB-1326|Incorrect date format for birthdate in TRT XML|TDS DLL, Student Report Processor|
+|SB-1309|Queue processing is not progressing in StudentReportProcessor in some cases|Student Report Processor|
+|SB-1311|intendedgrade, mingrade, maxgrade should not be required for stimuli|Test Item Bank|
+|SB-1281|Show Other Accommodation in Proctor Interface|TDS (Proctor)|
 
 #### 2015-May-13 (SPECIAL RELEASE)
-`R01.00.55-20150513` - This release contains multiple bug fixes in: 1) ART 2) TDS (Student) 3) Itemrenderer and 4) TDSDLL
-Key	Summary	Components Affected
-SB-1001	Slow response time for Load test	Admin and Reg Tools (ART)
-SB-736	Jurisdictional Behavior for Users Still Broken	Admin and Reg Tools (ART)
-SB-1003	ART Upload users Email case sensitivity	Admin and Reg Tools (ART)
-SB-1139	Add Entity name to ART REST API for users	Admin and Reg Tools (ART)
-SB-515	ART Data in filter fields allow viewing of other tenant's data	Admin and Reg Tools (ART)
-SB-829	ART Allow user to add role if the logged in user is at one level of the hierarchy that the role is assignable to. Don't allow it for levels above	Admin and Reg Tools (ART)
-SB-1189	ART Upload Accommodations Invalid value error messages displayed for correct values for Accommodation upload	Admin and Reg Tools (ART)
-SB-1256	Certain accommodation values have specified default values but those defaults are not set in ART	Admin and Reg Tools (ART)
-SB-145	"Other" field in Accommodation Template allows spaces, dashes and periods	Admin and Reg Tools (ART)
-SB-1301	TDS Proctor - Word List/Translation in Proctor interface is displayed incorrectly for English Language selected in ART	Admin and Reg Tools (ART)
-SB-1286	TDS Student Features/Tools - Tutorial window displays error on all platforms except iPad	TDS (Student)
-SB-1287	TDS Student - "Pause/Resume Speaking" option/feature should not be displayed in Mobile devices (iPad/Android)	TDS (Student)
-SB-1181	TDS No voice pack enabled for TTS check in Diagnostic Page	TDS (Student)
+`R01.00.55-20150513` - This release contains multiple bug fixes in:
+
+1. [ART](https://github.com/SmarterApp/ART)
+2. TDS ([Student](https://github.com/SmarterApp/Student))
+3. [Itemrenderer](https://github.com/SmarterApp/Itemrenderer)
+4. [TDSDLL](https://github.com/SmarterApp/TDSDLL)
+
+|Key|Summary|Components Affected|
+|---|---|---|
+|SB-1001|Slow response time for Load test|Admin and Reg Tools (ART)|
+|SB-736|Jurisdictional Behavior for Users Still Broken|Admin and Reg Tools (ART)|
+|SB-1003|ART Upload users Email case sensitivity|Admin and Reg Tools (ART)|
+|SB-1139|Add Entity name to ART REST API for users|Admin and Reg Tools (ART)|
+|SB-515|ART Data in filter fields allow viewing of other tenant's data|Admin and Reg Tools (ART)|
+|SB-829|ART Allow user to add role if the logged in user is at one level of the hierarchy that the role is assignable to. Don't allow it for levels above|Admin and Reg Tools (ART)|
+|SB-1189|ART Upload Accommodations Invalid value error messages displayed for correct values for Accommodation upload|Admin and Reg Tools (ART)|
+|SB-1256|Certain accommodation values have specified default values but those defaults are not set in ART|Admin and Reg Tools (ART)|
+|SB-145|"Other" field in Accommodation Template allows spaces, dashes and periods|Admin and Reg Tools (ART)|
+|SB-1301|TDS Proctor - Word List/Translation in Proctor interface is displayed incorrectly for English Language selected in ART|Admin and Reg Tools (ART)|
+|SB-1286|TDS Student Features/Tools - Tutorial window displays error on all platforms except iPad|TDS (Student)|
+|SB-1287|TDS Student - "Pause/Resume Speaking" option/feature should not be displayed in Mobile devices (iPad/Android)|TDS (Student)|
+|SB-1181|TDS No voice pack enabled for TTS check in Diagnostic Page|TDS (Student)|
 
 #### 2015-May-04 (SPECIAL RELEASE)
 `R01.00.54-20150504` - This release contains the bug fixes for sample page reload in IRIS-Student
-Key	Summary	Components Affected
-SB-1279	In iris sample page same item can not be loaded second time without refreshing page	IRiS (Student.library)
+
+|Key|Summary|Components Affected|
+|---|---|---|
+|SB-1279|In iris sample page same item can not be loaded second time without refreshing page|IRiS (Student.library)|
 
 #### 2015-May-02 (SPECIAL RELEASE)
-`R01.00.53-20150502` - This release contains multiple bug fixes in: 1) ART 2) Itemscoring 3) SharedMultijar 4) TDSDLL and 5) Studentreportprocessor . Changes are documented in the associated README files. The following are the features implemented and bugs fixed since the last release.
-Key	Summary	Components Affected
-SB-1269	Item scoring can return incorrect results under certain error conditions	ItemScoring
-SB-1285	Change loggers for TrClient to Debug from Info	SharedMultijar
-SB-1266	connection pool in StudentReportProcessor is not configured properly	Student Report Processor
-SB-1288	Special characters in reporting XML throwing 400 Bad Request	Student Report Processor, TDS DLL
-SB-1276	_ActiveOpps_FN should be called once in every 10 minutes	TDSDLL
-SB-1282	Keep only one record for student or proctor in package tables	TDS DLL
-SB-1289	testKeyAccoms Temporary table is not being dropped explicitly	TDS DLL
-SB-1280	TDS Review page not displaying options in dropdown	TDS (Student)
-SB-1293	ART-TDS Certain accommodations are not reflected in TDS interface but are reflected in XML file	TDS (Proctor)
+`R01.00.53-20150502` - This release contains multiple bug fixes in:
+
+1. [ART](https://github.com/SmarterApp/ART)
+2. [Itemscoring](https://github.com/SmarterApp/Itemscoring)
+3. [SharedMultijar](https://github.com/SmarterApp/SharedMultijar)
+4. [TDSDLL](https://github.com/SmarterApp/TDSDLL)
+5. [Studentreportprocessor](https://github.com/SmarterApp/Studentreportprocessor)
+
+Changes are documented in the associated README files. The following are the features implemented and bugs fixed since the last release.
+
+|Key|Summary|Components Affected|
+|---|---|---|
+|SB-1269|Item scoring can return incorrect results under certain error conditions|ItemScoring|
+|SB-1285|Change loggers for TrClient to Debug from Info|SharedMultijar|
+|SB-1266|connection pool in StudentReportProcessor is not configured properly|Student Report Processor|
+|SB-1288|Special characters in reporting XML throwing 400 Bad Request|Student Report Processor, TDS DLL|
+|SB-1276|_ActiveOpps_FN should be called once in every 10 minutes|TDSDLL|
+|SB-1282|Keep only one record for student or proctor in package tables|TDS DLL|
+|SB-1289|testKeyAccoms Temporary table is not being dropped explicitly|TDS DLL|
+|SB-1280|TDS Review page not displaying options in dropdown|TDS (Student)|
+|SB-1293|ART-TDS Certain accommodations are not reflected in TDS interface but are reflected in XML file|TDS (Proctor)|
 
 #### 2015-Apr-24 (SPECIAL RELEASE)
 `R01.00.52-20150424` - This release contains multiple bug fixes in: 1) ART 2) TDS (Student) 3) TDS (Proctor) 4)Itemscoring 5) Itemrenderer 6) ContentUploader 7) SharedMultijar and 8) TDSDLL. Changes are documented in the associated README files. The following are the features implemented and bugs fixed since the last release.
